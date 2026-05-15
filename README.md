@@ -23,6 +23,22 @@
 
 ---
 
+## 📸 Screenshots
+
+### 🔍 Phishing URL Detected
+![Phishing Detection](screenshots/screenshot1-phishing.png)
+
+### ✅ Safe URL Result
+![Safe URL](screenshots/screenshot2-safe.png)
+
+### 📊 Analytics Dashboard
+![Dashboard](screenshots/screenshot3-dashboard.png)
+
+### 📋 Scan History
+![History](screenshots/screenshot4-history.png)
+
+
+
 ## 🚀 Quick Start
 
 ### Backend
