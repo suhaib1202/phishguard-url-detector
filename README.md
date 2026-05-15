@@ -41,9 +41,6 @@ npm install
 npm run dev
 ```
 
-Open **http://localhost:3000** — the UI is live.  
-API docs at **http://localhost:8000/api/docs**
-
 ---
 
 ## 🏗️ Architecture
